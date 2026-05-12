@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Jharokha · झरोखा</title>
+    <link rel="stylesheet" href="jharokha.css" />
+  </head>
+  <body>
+    <div id="desktop">
+      <div id="wallpaper-mark">झरोखा</div>
+      <div id="welcome">
+        <div class="welcome-title">Welcome to Jharokha</div>
+        <div class="welcome-sub">
+          Click <span class="kbd">झ</span> to summon an agent.
+        </div>
+      </div>
+      <div id="windows"></div>
+    </div>
+
+    <div id="start-menu" class="hidden" aria-hidden="true">
+      <div class="start-header">
+        <div class="brand-mark">झ</div>
+        <div>
+          <div class="brand-name">Jharokha</div>
+          <div class="brand-sub">v0.0.1 · the window to your agents</div>
+        </div>
+      </div>
+      <div class="start-section-label">Agents</div>
+      <div id="agent-list"></div>
+      <div class="start-footer" id="start-footer">
+        <span id="llm-dot" class="dot"></span>
+        <span id="llm-status">checking…</span>
+      </div>
+    </div>
+
+    <div id="taskbar">
+      <button id="start-btn" title="Start (Jharokha)">झ</button>
+      <div id="taskbar-running"></div>
+      <div id="taskbar-clock">--:--</div>
+    </div>
+
+    <script src="jharokha.js"></script>
+  </body>
+</html>

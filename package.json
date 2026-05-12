@@ -1,0 +1,18 @@
+{
+  "name": "jharokha",
+  "version": "0.0.1",
+  "description": "An open-source OS for AI agents — a Windows-like desktop where every window is an agent.",
+  "type": "module",
+  "main": "server/index.js",
+  "scripts": {
+    "start": "node server/index.js"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.40.0",
+    "dotenv": "^16.4.5",
+    "express": "^4.21.0"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
